@@ -1,0 +1,14 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+
+# Test Output
+test-output/
+snaps/
+
+# Local
+drivers/
